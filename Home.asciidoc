@@ -1,1 +1,7 @@
 Welcome to the edu wiki!
+
+
+ http://141.223.112.76:8180/M00/M00S22/login.mvc   
+
+교육생 계정은 01~50 까지이며 
+교육생 : eduwork01 / edurowk!23    
