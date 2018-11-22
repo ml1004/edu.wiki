@@ -1,7 +1,11 @@
 Welcome to the edu wiki!
 
+분석워크벤치 url
+http://141.223.112.76:8180/M00/M00S22/login.mvc   
 
- http://141.223.112.76:8180/M00/M00S22/login.mvc   
+교육용 계정은 01~50 까지이며   
+교육용 id : eduwork01 ~  eduwork50
 
-교육생 계정은 01~50 까지이며 
-교육생 : eduwork01 / edurowk!23    
+교육용 계정 비밀번호:  edurowk!23    
+
+
