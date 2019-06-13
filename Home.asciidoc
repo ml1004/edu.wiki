@@ -1,5 +1,10 @@
 Welcome to the edu wiki!
 
+http://alb-was-1161251887.ap-northeast-2.elb.amazonaws.com:9090/M00/M00S22/login_check_aws.mvc?pageID=m00s221030_f001#none
+
+
+
+
 lightGBM 
 
 분석워크벤치 url   
