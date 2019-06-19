@@ -1,1 +1,3 @@
 python환경
+
+Miniconda3
