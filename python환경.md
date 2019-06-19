@@ -41,13 +41,13 @@ conda install -c conda-forge  numpy==1.14.3
 conda install -c conda-forge  pandas==0.23.0   
 conda install -c conda-forge  xlrd==1.1.0    
 
-
+----
 conda install -c conda-forge  matplotlib==2.2.2    
- 
 
 
 conda activate C:\ProgramData\venv36_3    
 C:\ProgramData\venv36_3\Scripts\jupyter-notebook.exe   
+
 
 http://localhost:8888/lab   
 
