@@ -1,6 +1,7 @@
 python환경
 
-Miniconda3
+* Miniconda3
+* 파이참을 설치
 
 Anaconda Prompt 에서 
 C:\ProgramData\venv36_3
@@ -35,3 +36,7 @@ conda install -c conda-forge jupyterlab==0.32.1
 pip install numpy==1.14.3   
 pip install pandas==0.23.0   
 pip install xlrd==1.1.0   
+
+conda activate C:\ProgramData\venv36_3   
+C:\ProgramData\venv36_3\Scripts\jupyter-notebook.exe
+
