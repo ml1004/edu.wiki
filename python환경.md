@@ -58,3 +58,4 @@ Writing default config to: C:\home\pd255922\.jupyter\jupyter_notebook_config.py
 Replace by c.NotebookApp.notebook_dir = 'C:\home2\'   
 C:\home\pd255922\.jupyter\jupyter_notebook_config.py    
  
+패키지 목록 버전 드리고
