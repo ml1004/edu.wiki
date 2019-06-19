@@ -21,3 +21,7 @@ conda create -n C:\ProgramData\venv36_3 python=3.6
 # To deactivate an active environment, use
 #
 #     $ conda deactivate
+
+
+conda install -c conda-forge jupyter==1.0.0   
+conda install -c conda-forge jupyterlab==0.32.1   
