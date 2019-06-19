@@ -48,6 +48,13 @@ conda install -c conda-forge  matplotlib==2.2.2
 conda activate C:\ProgramData\venv36_3    
 C:\ProgramData\venv36_3\Scripts\jupyter-notebook.exe   
 
-
 http://localhost:8888/lab   
 
+
+
+
+jupyter notebook --generate-config    
+Writing default config to: C:\home\pd255922\.jupyter\jupyter_notebook_config.py   
+Replace by c.NotebookApp.notebook_dir = 'C:\home2\'   
+C:\home\pd255922\.jupyter\jupyter_notebook_config.py    
+ 
