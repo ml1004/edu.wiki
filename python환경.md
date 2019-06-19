@@ -35,7 +35,11 @@ conda install -c conda-forge jupyterlab==0.32.1
 -----   
 pip install numpy==1.14.3   
 pip install pandas==0.23.0   
-pip install xlrd==1.1.0   
+pip install xlrd==1.1.0  
+
+conda install -c conda-forge  numpy==1.14.3   
+conda install -c conda-forge  pandas==0.23.0   
+conda install -c conda-forge  xlrd==1.1.0    
 
 conda activate C:\ProgramData\venv36_3   
 C:\ProgramData\venv36_3\Scripts\jupyter-notebook.exe
