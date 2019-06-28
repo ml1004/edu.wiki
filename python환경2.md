@@ -35,3 +35,10 @@ JPype1‑0.6.3‑cp36‑cp36m‑win_amd64.whl
 * customized-konlpy   
 https://github.com/lovit/customized_konlpy
 
+
+ >>> import jpype
+ >>> p = jpype.getDefaultJVMPath()
+ >>> jpype.startJVM( p )
+
+https://github.com/konlpy/konlpy/issues/24
+
