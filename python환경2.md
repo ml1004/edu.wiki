@@ -28,4 +28,10 @@ pip install customized_konlpy_0.0.64.zip
 conda config --set ssl_verify false
 conda install -c conda-forge JPype1==0.6.3
 
+JPype1 한단계 다운그레이드 하니 설치 되었다.ㅜ    
+JPype1‑0.6.3‑cp37‑cp37m‑win_amd64.whl  >>>
+JPype1‑0.6.3‑cp36‑cp36m‑win_amd64.whl  
+
+* customized-konlpy   
+https://github.com/lovit/customized_konlpy
 
