@@ -42,3 +42,7 @@ https://github.com/lovit/customized_konlpy
 
 https://github.com/konlpy/konlpy/issues/24
 
+* JAVA_HOME 반드시 설정, PATH
+JAVA_HOME = D:\java\jre_1_8\bin\
+PATH=%JAVA_HOME%\bin;
+
