@@ -21,4 +21,9 @@ pip install JPype1-0.6.3.tar.gz
 pip install konlpy-0.5.1.tar.gz
 pip install customized_konlpy_0.0.64.zip
 
+* 1111
+%windir%\System32\cmd.exe "/K" C:\Programs\Miniconda3\Scripts\activate.bat C:\Programs\Miniconda3
+
+
+
 
