@@ -6,8 +6,19 @@
 > C:\Users\Administrator\AppData\Roaming\pip\
 
 > pip.ini (Windows) or pip.conf (unix)
-> [global]
-> trusted-host = pypi.python.org
->                pypi.org
->                files.pythonhosted.org
+
+
+[global]
+trusted-host = pypi.python.org
+               pypi.org
+               files.pythonhosted.org
+
+pip install --upgrade pip
+
+
+* JPype1   
+pip install JPype1-0.6.3.tar.gz
+pip install konlpy-0.5.1.tar.gz
+pip install customized_konlpy_0.0.64.zip
+
 
